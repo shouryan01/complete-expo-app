@@ -1,0 +1,6 @@
+Use NativeWind for styling.
+
+Use the following commands to add Gluestack UI components:
+
+npx gluestack-ui add box
+npx gluestack-ui add button
